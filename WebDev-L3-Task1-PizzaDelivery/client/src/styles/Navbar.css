@@ -1,0 +1,331 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  width: 100%;
+  min-height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 40px;
+
+  background: linear-gradient(
+    90deg,
+    #ff4d4d,
+    #ff7043
+  );
+
+  color: white;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+
+  position: relative;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+  color: white;
+  text-decoration: none;
+
+  font-size: 26px;
+  font-weight: 800;
+
+  white-space: nowrap;
+
+  transition: 0.2s ease;
+}
+
+.logo:hover {
+  transform: scale(1.03);
+}
+
+/* =========================
+   DESKTOP NAV
+========================= */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  white-space: nowrap;
+
+  transition: 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #ffe082;
+}
+
+/* =========================
+   REGISTER
+========================= */
+
+.register-link {
+  background: white !important;
+  color: #ff4d4d !important;
+
+  padding: 9px 15px;
+
+  border-radius: 8px;
+
+  font-weight: 700 !important;
+}
+
+.register-link:hover {
+  background: #ffe082 !important;
+  color: #333 !important;
+}
+
+/* =========================
+   USER
+========================= */
+
+.user-name {
+  color: white;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* =========================
+   LOGOUT
+========================= */
+
+.logout-btn {
+  border: 1px solid rgba(255, 255, 255, 0.7);
+
+  background: rgba(255, 255, 255, 0.12);
+
+  color: white;
+
+  padding: 8px 14px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: 0.2s ease;
+}
+
+.logout-btn:hover {
+  background: white;
+  color: #ff4d4d;
+}
+
+/* =========================
+   MOBILE BUTTON
+========================= */
+
+.menu-btn {
+  display: none;
+
+  border: none;
+  background: transparent;
+
+  color: white;
+
+  font-size: 28px;
+
+  cursor: pointer;
+
+  padding: 5px;
+
+  line-height: 1;
+}
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+.mobile-menu {
+  display: none;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 900px) {
+
+  .navbar {
+    padding: 0 22px;
+  }
+
+  .nav-links {
+    gap: 13px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+  .logo {
+    font-size: 23px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    min-height: 64px;
+
+    padding: 0 18px;
+
+    flex-wrap: wrap;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  /* Hide desktop links */
+
+  .nav-links {
+    display: none;
+  }
+
+  /* Show hamburger */
+
+  .menu-btn {
+    display: block;
+  }
+
+  /* Mobile dropdown */
+
+  .mobile-menu {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 5px;
+
+    padding: 12px 0 16px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .mobile-menu a {
+    color: white;
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    padding: 12px 14px;
+
+    border-radius: 8px;
+
+    transition: 0.2s ease;
+  }
+
+  .mobile-menu a:hover {
+    background: rgba(255, 255, 255, 0.12);
+  }
+
+  /* Mobile register */
+
+  .mobile-register {
+    background: white !important;
+    color: #ff4d4d !important;
+
+    text-align: center;
+
+    font-weight: 700 !important;
+
+    margin-top: 4px;
+  }
+
+  /* Mobile user */
+
+  .mobile-user {
+    color: white;
+
+    padding: 12px 14px;
+
+    font-weight: 600;
+
+    border-radius: 8px;
+
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  /* Mobile logout */
+
+  .mobile-logout {
+    width: 100%;
+
+    border: 1px solid rgba(255, 255, 255, 0.6);
+
+    background: rgba(255, 255, 255, 0.1);
+
+    color: white;
+
+    padding: 12px 14px;
+
+    border-radius: 8px;
+
+    text-align: left;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+  }
+
+  .mobile-logout:hover {
+    background: white;
+    color: #ff4d4d;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 400px) {
+
+  .navbar {
+    padding: 0 14px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .menu-btn {
+    font-size: 26px;
+  }
+}

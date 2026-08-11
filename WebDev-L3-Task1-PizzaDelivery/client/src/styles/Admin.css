@@ -1,0 +1,500 @@
+/* ================================
+   ADMIN DASHBOARD
+================================ */
+
+.admin-container {
+  min-height: calc(100vh - 70px);
+  padding: 50px 6%;
+  background: #f7f8fc;
+}
+
+/* ================================
+   HEADER
+================================ */
+
+.admin-header {
+  max-width: 1200px;
+  margin: 0 auto 35px;
+}
+
+.admin-badge {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 6px;
+  background: #ffe8df;
+  color: #e4572e;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.admin-header h1 {
+  margin: 10px 0 5px;
+  font-size: 40px;
+  color: #222;
+}
+
+.admin-header p {
+  margin: 0;
+  color: #777;
+  font-size: 16px;
+}
+
+/* ================================
+   STATS
+================================ */
+
+.admin-stats {
+  max-width: 1200px;
+  margin: 0 auto 45px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.stat-card {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  border: 1px solid #eee;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+
+  transition: 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.09);
+}
+
+.stat-icon {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 13px;
+  background: #fff0e8;
+
+  font-size: 25px;
+}
+
+.stat-card span {
+  display: block;
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 25px;
+  color: #222;
+}
+
+/* ================================
+   ORDERS HEADING
+================================ */
+
+.orders-heading {
+  max-width: 1200px;
+  margin: 0 auto 22px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.orders-heading h2 {
+  margin: 0 0 5px;
+  font-size: 26px;
+  color: #222;
+}
+
+.orders-heading p {
+  margin: 0;
+  color: #888;
+  font-size: 14px;
+}
+
+.orders-count {
+  padding: 8px 15px;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  color: #e4572e;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ================================
+   ORDER LIST
+================================ */
+
+.admin-orders {
+  max-width: 1200px;
+  margin: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ================================
+   ORDER CARD
+================================ */
+
+.admin-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+
+  border: 1px solid #eee;
+
+  box-shadow: 0 7px 25px rgba(0, 0, 0, 0.06);
+
+  transition: 0.3s ease;
+}
+
+.admin-card:hover {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* ================================
+   ORDER TOP
+================================ */
+
+.admin-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eee;
+}
+
+.admin-order-label {
+  display: block;
+  color: #999;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.admin-card-top h3 {
+  margin: 5px 0 0;
+  color: #333;
+  font-size: 18px;
+}
+
+/* ================================
+   STATUS BADGES
+================================ */
+
+.admin-status {
+  padding: 8px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.status-pending {
+  background: #fff3cd;
+  color: #946c00;
+}
+
+.status-preparing {
+  background: #e4efff;
+  color: #2463b5;
+}
+
+.status-out-for-delivery {
+  background: #eee8ff;
+  color: #6848bd;
+}
+
+.status-delivered {
+  background: #e2f7e9;
+  color: #21844a;
+}
+
+/* ================================
+   CUSTOMER
+================================ */
+
+.customer-info {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  margin: 22px 0;
+}
+
+.customer-avatar {
+  width: 45px;
+  height: 45px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #ff7043,
+    #ff9800
+  );
+
+  color: white;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.customer-info h3 {
+  margin: 0 0 3px;
+  font-size: 16px;
+  color: #333;
+}
+
+.customer-info p {
+  margin: 0;
+  font-size: 13px;
+  color: #888;
+}
+
+/* ================================
+   PIZZA ITEMS
+================================ */
+
+.admin-items {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.admin-pizza {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  padding: 12px;
+
+  background: #fffaf8;
+  border-radius: 12px;
+}
+
+.admin-pizza img {
+  width: 75px;
+  height: 60px;
+
+  object-fit: cover;
+
+  border-radius: 9px;
+  flex-shrink: 0;
+}
+
+.admin-pizza-info {
+  flex: 1;
+}
+
+.admin-pizza-info h4 {
+  margin: 0 0 5px;
+  color: #333;
+  font-size: 15px;
+}
+
+.admin-pizza-info p {
+  margin: 0;
+  color: #888;
+  font-size: 13px;
+}
+
+.admin-pizza > strong {
+  color: #e4572e;
+  font-size: 15px;
+}
+
+/* ================================
+   ADDRESS
+================================ */
+
+.admin-address {
+  margin-top: 20px;
+  padding: 15px;
+
+  background: #f8f9fc;
+  border-radius: 10px;
+}
+
+.admin-address span {
+  display: block;
+  margin-bottom: 6px;
+
+  color: #777;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.admin-address p {
+  margin: 0;
+  color: #555;
+  font-size: 14px;
+}
+
+/* ================================
+   BOTTOM
+================================ */
+
+.admin-card-bottom {
+  margin-top: 22px;
+  padding-top: 20px;
+
+  border-top: 1px solid #eee;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+.admin-total span {
+  display: block;
+  color: #999;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.admin-total strong {
+  color: #e4572e;
+  font-size: 28px;
+}
+
+.admin-status-control {
+  width: 220px;
+}
+
+.admin-status-control label {
+  display: block;
+  color: #777;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.status-select {
+  width: 100%;
+  padding: 11px 12px;
+
+  border: 1px solid #ddd;
+  border-radius: 9px;
+
+  background: white;
+  color: #333;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.status-select:focus {
+  outline: none;
+  border-color: #ff7043;
+}
+
+/* ================================
+   EMPTY
+================================ */
+
+.empty-admin {
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 50px 30px;
+
+  background: white;
+  border-radius: 20px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+.empty-admin > div {
+  font-size: 60px;
+}
+
+.empty-admin h2 {
+  margin: 15px 0 8px;
+}
+
+.empty-admin p {
+  color: #888;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+
+  .admin-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 650px) {
+
+  .admin-container {
+    padding: 35px 15px 60px;
+  }
+
+  .admin-header h1 {
+    font-size: 32px;
+  }
+
+  .admin-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .orders-heading {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  .admin-card {
+    padding: 18px;
+  }
+
+  .admin-card-top {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .admin-card-bottom {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .admin-status-control {
+    width: 100%;
+  }
+
+  .admin-pizza img {
+    width: 65px;
+    height: 55px;
+  }
+
+}

@@ -1,0 +1,28 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f5f5f5;
+  color:#222;
+}
+
+a{
+  text-decoration:none;
+}
+
+button{
+  transition:.3s;
+}
+
+button:hover{
+  transform:scale(1.03);
+}
+
+img{
+  max-width:100%;
+  display:block;
+}

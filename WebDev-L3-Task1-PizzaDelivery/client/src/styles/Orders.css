@@ -1,0 +1,400 @@
+/* ================================
+   MY ORDERS
+================================ */
+
+.orders-container {
+  min-height: calc(100vh - 70px);
+  padding: 60px 7%;
+  background: #fffaf7;
+}
+
+/* ================================
+   HEADER
+================================ */
+
+.orders-header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.orders-icon {
+  font-size: 48px;
+  margin-bottom: 8px;
+}
+
+.orders-header h1 {
+  margin: 0;
+  font-size: 42px;
+  color: #222;
+  font-weight: 800;
+}
+
+.orders-header p {
+  margin-top: 10px;
+  color: #777;
+  font-size: 17px;
+}
+
+/* ================================
+   ORDERS LIST
+================================ */
+
+.orders-list {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* ================================
+   ORDER CARD
+================================ */
+
+.order-card {
+  background: #ffffff;
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f1e8e3;
+}
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.order-label {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  color: #999;
+  font-weight: 700;
+}
+
+.order-card-header h3 {
+  margin: 6px 0 0;
+  font-size: 20px;
+  color: #222;
+}
+
+/* ================================
+   STATUS
+================================ */
+
+.order-status {
+  padding: 9px 18px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.status-pending {
+  background: #fff3cd;
+  color: #946c00;
+}
+
+.status-preparing {
+  background: #e8f1ff;
+  color: #2463b5;
+}
+
+.status-delivery {
+  background: #e9e4ff;
+  color: #6045b5;
+}
+
+.status-delivered {
+  background: #e4f8eb;
+  color: #20844b;
+}
+
+/* ================================
+   DIVIDER
+================================ */
+
+.order-divider {
+  height: 1px;
+  background: #eeeeee;
+  margin: 25px 0;
+}
+
+/* ================================
+   ORDER TRACKING
+================================ */
+
+.order-tracking {
+  padding: 5px 5px 10px;
+}
+
+.order-tracking h3 {
+  margin: 0 0 25px;
+  font-size: 18px;
+  color: #333;
+}
+
+.tracking-steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+}
+
+.tracking-steps::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  left: 8%;
+  right: 8%;
+  height: 3px;
+  background: #e8e8e8;
+  z-index: 0;
+}
+
+.tracking-step {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  width: 25%;
+  color: #aaa;
+  font-size: 12px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.tracking-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #eeeeee;
+  color: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  border: 4px solid #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.tracking-step.completed {
+  color: #e64b3c;
+}
+
+.tracking-step.completed .tracking-circle {
+  background: #e64b3c;
+  color: white;
+}
+
+/* ================================
+   PIZZA ITEMS
+================================ */
+
+.order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px;
+  border-radius: 14px;
+  background: #fffaf8;
+}
+
+.order-pizza-image {
+  width: 90px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.order-item-info {
+  flex: 1;
+}
+
+.order-item-info h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  color: #333;
+}
+
+.order-item-info p {
+  margin: 0;
+  color: #888;
+  font-size: 14px;
+}
+
+.order-item > strong {
+  color: #e64b3c;
+  font-size: 17px;
+}
+
+/* ================================
+   FOOTER
+================================ */
+
+.order-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+}
+
+.order-address span,
+.order-total span {
+  display: block;
+  color: #999;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.order-address p {
+  margin: 0;
+  color: #555;
+  font-size: 15px;
+}
+
+.order-total {
+  text-align: right;
+}
+
+.order-total strong {
+  font-size: 25px;
+  color: #e64b3c;
+}
+
+/* ================================
+   EMPTY ORDERS
+================================ */
+
+.empty-orders-card {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 60px 30px;
+  background: white;
+  border-radius: 22px;
+  text-align: center;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.07);
+}
+
+.empty-orders-icon {
+  font-size: 65px;
+}
+
+.empty-orders-card h2 {
+  font-size: 28px;
+  margin: 15px 0 8px;
+}
+
+.empty-orders-card p {
+  color: #777;
+  line-height: 1.7;
+}
+
+.browse-pizza-btn {
+  margin-top: 20px;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #ef5350, #f4a300);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ================================
+   LOADING
+================================ */
+
+.orders-loading {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #777;
+}
+
+.loading-spinner {
+  width: 42px;
+  height: 42px;
+  border: 4px solid #eee;
+  border-top-color: #e64b3c;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 700px) {
+  .orders-container {
+    padding: 40px 15px;
+  }
+
+  .orders-header h1 {
+    font-size: 32px;
+  }
+
+  .order-card {
+    padding: 20px;
+  }
+
+  .order-card-header {
+    align-items: flex-start;
+  }
+
+  .tracking-step {
+    font-size: 10px;
+  }
+
+  .tracking-circle {
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+  }
+
+  .tracking-steps::before {
+    top: 15px;
+  }
+
+  .order-item {
+    gap: 12px;
+  }
+
+  .order-pizza-image {
+    width: 70px;
+    height: 60px;
+  }
+
+  .order-item-info h3 {
+    font-size: 15px;
+  }
+
+  .order-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .order-total {
+    text-align: left;
+  }
+}
